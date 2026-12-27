@@ -18,6 +18,7 @@ Tudo é HTML, CSS e JavaScript puro, sem build e sem dependências, publicado no
 | 6 | Rastro de Luz | Rastro de Luz, Bolhas, Joias |
 | 7 (especial) | Calangada | Calangada |
 | 8 (especial) | Cripta Neon | Cripta Neon |
+| 9 (especial) | Estoura Balão! | Estoura Balão! |
 
 ## Códigos secretos
 
@@ -72,7 +73,7 @@ Os placares ficam em `ranking/{jogo-modo}/scores`. O plano gratuito permite 50 m
 ## Estrutura
 
 ```
-index.html                 banca: as 8 capas e o Hall da Fama
+index.html                 banca: as 9 capas e o Hall da Fama
 edicoes/NN/index.html      a revista (capa, análises, dicas, detonado, cartas, classificados, CD-ROM)
 edicoes/NN/arte.svg        arte da capa
 edicoes/NN/prints/         capturas de tela usadas nas análises

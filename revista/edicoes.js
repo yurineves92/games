@@ -23,6 +23,7 @@ const ICONE = {
   joias: `<svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1a0f00"/><path d="M4 .8L7.2 4 4 7.2.8 4Z" fill="#ff3b5c" stroke="#fff" stroke-width=".3"/><circle cx="12" cy="4" r="3" fill="#00e5ff" stroke="#fff" stroke-width=".3"/><path d="M4 8.8l3 5.6H1Z" fill="#39ff14" stroke="#fff" stroke-width=".3"/><path d="M12 8.6l.9 2 2.2.2-1.7 1.4.6 2.2L12 13.2l-2 1.2.6-2.2-1.7-1.4 2.2-.2Z" fill="#ffd400" stroke="#fff" stroke-width=".3"/><g fill="#fff" opacity=".75"><path d="M2.6 3.4L4 2v1.6Z"/><circle cx="11" cy="3" r=".7"/></g></svg>`,
   calangada: `<svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0a1a3a"/><path d="M0 11c2-2 4-1 6-2s3-3 5-2 3 1 5 0v9H0Z" fill="#2a1a0a" stroke="#7dff3a" stroke-width=".6"/><circle cx="9.5" cy="9.2" r="1.6" fill="#0a1a3a"/><rect y="14.5" width="16" height="1.5" fill="#00e5ff" opacity=".7"/><path d="M3 9.4c.6-.8 1.6-.9 2.4-.5l1 .6-.3.5-.9-.3-.3.9h-.5l.1-.9-.7.2-.4.9h-.5Z" fill="#7dff3a"/><path d="M4.4 8.6a1 1 0 0 1 1.6-.2" stroke="#ff2bd6" stroke-width=".7" fill="none"/><path d="M6.4 8.4L8 6.6" stroke="#ffd400" stroke-width=".6"/><path d="M8.6 2.6Q11 1 13 3.6" stroke="#fff" stroke-width=".4" stroke-dasharray=".6 .5" fill="none"/><circle cx="13.2" cy="4" r=".9" fill="#ffb000"/></svg>`,
   cripta: `<svg viewBox="0 0 16 16" shape-rendering="crispEdges"><rect width="16" height="16" fill="#07040f"/><g fill="#2a2140"><rect x="0" y="0" width="16" height="3"/><rect x="0" y="0" width="2" height="16"/><rect x="14" y="0" width="2" height="16"/></g><g fill="#3a2f58"><rect x="2" y="1" width="3" height="1"/><rect x="9" y="1" width="4" height="1"/></g><rect x="6" y="2" width="4" height="3" fill="#000"/><rect x="7" y="3" width="2" height="2" fill="#b26bff"/><circle cx="8" cy="10" r="4.5" fill="#b26bff" opacity=".18" shape-rendering="auto"/><rect x="7" y="8" width="2" height="2" fill="#ffd9b0"/><rect x="6" y="10" width="4" height="3" fill="#b26bff"/><rect x="10" y="9" width="1" height="2" fill="#ffd400"/><rect x="5" y="9" width="1" height="3" fill="#c0c0c0"/><rect x="11" y="12" width="2" height="2" fill="#ff3b5c"/><rect x="11" y="12" width="1" height="1" fill="#000"/></svg>`,
+  'estoura-balao': `<svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0a1a3a"/><path d="M0 1.5Q8 4 16 1.5" stroke="#fff" stroke-width=".3" fill="none"/><path d="M2 2.1h2v2.4l-1-.8-1 .8Z" fill="#ff2bd6"/><path d="M7 2.7h2v2.4l-1-.8-1 .8Z" fill="#ffd400"/><path d="M12 2.1h2v2.4l-1-.8-1 .8Z" fill="#39ff14"/><path d="M9.6 12.2q1 2.6 2 0Z" fill="#ffb000"/><path d="M10.6 5.4L14 8.6l-1.9 3.8H9.1L7.2 8.6Z" fill="#ff2bd6" stroke="#000" stroke-width=".4"/><path d="M10.6 5.6L12 8.6l-.7 3.6H9.9L9.2 8.6Z" fill="#ffd400"/><path d="M0 13.4h16V16H0Z" fill="#1d7a34"/><circle cx="3" cy="9.4" r="1.9" fill="#2a2a40" stroke="#000" stroke-width=".3"/><path d="M4.4 8.6q2.4-.4 2.7 1.4-1.4-.4-2.6 0Z" fill="#ff8a00" stroke="#000" stroke-width=".2"/><circle cx="3.4" cy="9" r=".6" fill="#fff"/><path d="M1.4 13.4q-.3-3 1.6-3t1.6 3Z" fill="#2a2a40"/></svg>`,
 };
 
 const JOGOS = {
@@ -46,6 +47,7 @@ const JOGOS = {
   joias: { nome: 'Joias', pasta: 'jogos/joias/', cor: '#ffd400', ed: 6, recordes: [['joias_hi_classico', 'Clássico'], ['joias_hi_relogio', 'Relógio']], ranking: 'joias-classico', rankingNome: 'Clássico' },
   calangada: { nome: 'Calangada', pasta: 'jogos/calangada/', cor: '#7dff3a', ed: 7, recordes: [['calangada_hi_facil', 'Fácil'], ['calangada_hi_normal', 'Normal'], ['calangada_hi_dificil', 'Difícil']], ranking: 'calangada-normal', rankingNome: 'Normal' },
   cripta: { nome: 'Cripta Neon', pasta: 'jogos/cripta/', cor: '#b26bff', ed: 8, recordes: [['cripta_hi_normal', 'Normal'], ['cripta_hi_pesadelo', 'Pesadelo']], ranking: 'cripta-normal', rankingNome: 'Normal' },
+  'estoura-balao': { nome: 'Estoura Balão!', pasta: 'jogos/estoura-balao/', cor: '#ff9a2e', ed: 9, recordes: [['estoura-balao_hi_facil', 'Fácil'], ['estoura-balao_hi_normal', 'Normal'], ['estoura-balao_hi_dificil', 'Difícil'], ['estoura-balao_hi_infinito-normal', 'Infinito']], ranking: 'estoura-balao-normal', rankingNome: 'Normal' },
 };
 
 const EDICOES = [
@@ -144,5 +146,17 @@ const EDICOES = [
     ],
     selo: 'Edição especial!', rodape: 'Mapas de todos os andares',
     jogos: ['cripta'],
+  },
+  {
+    n: 9, slug: '09', mes: 'Julho', ano: 'Ano 2', preco: 'R$ 7,90', cod: '7 891234 000093', especial: true,
+    fundo: 'linear-gradient(170deg, #050a24 0%, #14205a 40%, #5a1a5a 72%, #ff8a00 100%)',
+    manchete: 'Estoura Balão!', mancheteTam: '12cqw', manchete2: 'A bicharada defende a mata na festa julina', corManchete: '#ffd400',
+    chamadas: [
+      ['A turma', 'Os 8 bichos e as 48 melhorias', '#ff8a00'],
+      ['Detonado', 'Os 4 mapas e as ondas perigosas', '#22c55e'],
+      ['Chefão', 'Como furar o Balãozão', '#ff3b5c'],
+    ],
+    selo: 'Edição especial!', rodape: 'Guia de todos os balões',
+    jogos: ['estoura-balao'],
   },
 ];
