@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="brilho" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="18"/></filter>
+    <radialGradient id="fogo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd400" stop-opacity=".9"/><stop offset=".5" stop-color="#ff6a00" stop-opacity=".45"/><stop offset="1" stop-color="#ff2bd6" stop-opacity="0"/></radialGradient>
+    <symbol id="balao" viewBox="-20 -24 40 50" overflow="visible">
+      <path d="M-4 15Q0 28 4 15Z" fill="#ffb000"/>
+      <path d="M0-18L16-3 7 16H-7L-16-3Z" fill="currentColor" stroke="#140a1e" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M0-17L7-3 3 15H-3L-7-3Z" fill="#fff" opacity=".7"/>
+    </symbol>
+  </defs>
+  <g fill="#fff"><circle cx="50" cy="240" r="1.6"/><circle cx="150" cy="200" r="1.2"/><circle cx="560" cy="190" r="1.6"/><circle cx="90" cy="390" r="1.2"/><circle cx="545" cy="430" r="1.4"/><circle cx="250" cy="170" r="1.2"/><circle cx="400" cy="185" r="1.4"/></g>
+  <!-- bandeirinhas -->
+  <g>
+    <path d="M318 214Q440 150 600 200" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/>
+    <g stroke="#140a1e" stroke-width="1.5">
+      <path d="M336 192h26v34l-13-10-13 10Z" fill="#ffd400"/><path d="M388 180h26v34l-13-10-13 10Z" fill="#ff2bd6"/><path d="M440 174h26v34l-13-10-13 10Z" fill="#39ff14"/><path d="M492 176h26v34l-13-10-13 10Z" fill="#00e5ff"/><path d="M544 186h26v34l-13-10-13 10Z" fill="#ff8a00"/>
+    </g>
+  </g>
+  <!-- Balãozão -->
+  <ellipse cx="370" cy="370" rx="190" ry="170" fill="#ff2bd6" opacity=".35" filter="url(#brilho)"/>
+  <g transform="translate(370 370) rotate(-6) scale(2.35)">
+    <path d="M-16 46Q0 84 16 46Z" fill="#ffb000" filter="url(#glow)"/>
+    <path d="M0-55L39-36 52-3 23 47H-23L-52-3-39-36Z" fill="#8b3bff" stroke="#140a1e" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-34-36l7 11 7-11 7 11 7-11 6 11 7-11 7 11 7-11 7 11 7-11Z" fill="#ff2bd6"/><path d="M-36 22l7 10 7-10 8 10 7-10 7 10 7-10 8 10 7-10 7 10 7-10Z" fill="#00e5ff"/>
+    <circle cx="-16" cy="-7" r="9" fill="#fff"/><circle cx="16" cy="-7" r="9" fill="#fff"/><circle cx="-13" cy="-5" r="4.6"/><circle cx="19" cy="-5" r="4.6"/>
+    <path d="M-28-21L-7-13M28-21L7-13" stroke="#140a1e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-18 15Q0 5 18 15 0 24-18 15Z" fill="#fff" stroke="#140a1e" stroke-width="3"/>
+  </g>
+  <!-- balões menores -->
+  <g><use href="#balao" x="222" y="395" width="44" height="55" color="#ffd400"/><use href="#balao" x="196" y="455" width="38" height="48" color="#2f8bff"/><use href="#balao" x="535" y="395" width="48" height="60" color="#ff8a00"/></g>
+  <!-- estouro -->
+  <g transform="translate(262 500) scale(.8)" stroke-width="7" stroke-linecap="round" filter="url(#glow)"><path d="M0-22V-46M16-16L33-33M22 0H46M16 16L33 33M0 22V46M-16 16L-33 33M-22 0H-46M-16-16L-33-33" stroke="#ff2bd6"/></g>
+  <!-- chão e fogueira -->
+  <path d="M0 640Q150 590 300 622T600 612V800H0Z" fill="#0e2e1a"/><path d="M0 640Q150 590 300 622T600 612" fill="none" stroke="#39ff14" stroke-width="4" filter="url(#glow)"/>
+  <circle cx="350" cy="700" r="110" fill="url(#fogo)"/>
+  <g transform="translate(350 700) scale(.8)"><path d="M-36 30L36 10M36 30L-36 10" stroke="#6a3a1a" stroke-width="13" stroke-linecap="round"/><path d="M-24 14Q-30-22 0-56 30-22 24 14Z" fill="#ff6a00"/><path d="M-12 14Q-15-6 0-28 15-6 12 14Z" fill="#ffd400"/></g>
+  <!-- tucano -->
+  <path d="M0 540Q90 520 190 532" stroke="#140a1e" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M0 540Q90 520 190 532" stroke="#7a4a24" stroke-width="13" fill="none" stroke-linecap="round"/><ellipse cx="172" cy="515" rx="20" ry="9" transform="rotate(-28 172 515)" fill="#22a03a" stroke="#140a1e" stroke-width="3"/>
+  <g transform="translate(95 452) scale(3.5)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-20 14L-9 4-6 14Z" fill="#1a1a2a" stroke="#140a1e" stroke-width="2"/>
+    <ellipse cx="-3" cy="5" rx="12" ry="14" transform="rotate(11 -3 5)" fill="#2a2a40" stroke="#140a1e" stroke-width="2"/>
+    <path d="M-10 0Q-14 12-2 16 2 8-2 0Z" fill="#3d3d5c" stroke="#140a1e" stroke-width="1.6"/>
+    <circle cx="2" cy="-8" r="9" fill="#2a2a40" stroke="#140a1e" stroke-width="2"/><circle cx="4" cy="-4" r="6" fill="#fff"/>
+    <path d="M7-13Q22-16 25-4 18-7 8-3Z" fill="#ff8a00" stroke="#140a1e" stroke-width="1.6"/><path d="M8-3Q18-7 23-4 17 1 9 0Z" fill="#ffd400" stroke="#140a1e" stroke-width="1.4"/><path d="M21-11Q26-9 25-4L21-6Z" fill="#1a1a2a"/>
+    <circle cx="3" cy="-10" r="3.8" fill="#00c8e6"/><circle cx="3" cy="-10" r="2.4" fill="#fff"/><circle cx="3.7" cy="-10" r="1.3"/>
+    <path d="M-5 18v4M1 18v4" stroke="#5aa0ff" stroke-width="2.5"/>
+  </g>
+  <!-- capivara com pamonha -->
+  <g transform="translate(472 655) scale(-3 3)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-14 15v5M-6 17v5M4 16v5" stroke="#6a3a1a" stroke-width="4.5"/>
+    <ellipse cx="-5" cy="6" rx="16" ry="12" fill="#a86a3a" stroke="#140a1e" stroke-width="2"/>
+    <ellipse cx="9" cy="-6" rx="11" ry="9" fill="#b87a48" stroke="#140a1e" stroke-width="2"/>
+    <path d="M12-10h9q3 0 3 5t-4 6h-8Z" fill="#a86a3a" stroke="#140a1e" stroke-width="1.8"/><ellipse cx="22" cy="-6" rx="2" ry="2.4" fill="#3a1a0a"/>
+    <circle cx="10" cy="-9" r="2.4" fill="#fff"/><circle cx="10.8" cy="-9" r="1.3"/>
+    <path d="M-4-13Q6-19 17-14L15-17Q12-24 5-23T-2-15Z" fill="#ffd98a" stroke="#140a1e" stroke-width="1.8"/><path d="M-1-16Q6-20 14-16" fill="none" stroke="#ff3b5c" stroke-width="2"/>
+    <g transform="translate(16 6) rotate(-28)"><path d="M-7-3Q0-8 7-3V4Q0 9-7 4Z" fill="#ffe066" stroke="#140a1e" stroke-width="1.6"/><path d="M-2-6V7M-7 1H7" stroke="#22a03a" stroke-width="1.8"/></g>
+  </g>
+</svg>

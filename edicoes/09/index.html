@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="pt-BR" data-base="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Neon Nº 9</title>
+<meta name="description" content="Super Neon Nº 9, edição especial de festa julina: Estoura Balão!, a defesa de torres com bichos brasileiros. Guia dos 8 bichos e 48 melhorias, todos os balões, detonado dos 4 mapas e códigos secretos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff2bd6'/%3E%3Ctext x='16' y='24' font-family='Arial Black' font-size='20' text-anchor='middle' fill='%23ffd400' stroke='%23000' stroke-width='1.5'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Bungee&family=Caveat:wght@600&family=Press+Start+2P&family=Roboto+Condensed:ital,wght@0,400;0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../revista/revista.css">
+<style>
+  .turma { display: grid; gap: 18px; margin: 6px 0 22px; }
+  .bicho { border: 3px solid #000; background: #0c1230; color: #fff; box-shadow: 5px 5px 0 var(--c); display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 4px 16px; padding: 14px; }
+  .bicho canvas { width: 116px; height: 116px; background: radial-gradient(circle, color-mix(in srgb, var(--c) 45%, transparent), transparent 70%); }
+  .bicho h3 { font-family: var(--f-logo); font-weight: normal; font-size: 23px; line-height: 1.1; color: var(--c); text-shadow: 2px 2px 0 #000; }
+  .bicho .preco-b { font-family: var(--f-pixel); font-size: 9px; padding: 4px 6px; background: #ffd400; color: #000; display: inline-block; margin: 6px 0; }
+  .bicho p { font-size: 16px; line-height: 1.4; }
+  .caminhos { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+  .caminhos ol { list-style: none; margin: 0; padding: 8px 10px; border-left: 4px solid var(--k); background: rgba(255, 255, 255, 0.06); font-size: 14px; line-height: 1.35; display: grid; gap: 6px; align-content: start; }
+  .caminhos b { color: var(--k); }
+  .caminhos i { font-style: normal; opacity: 0.75; white-space: nowrap; }
+  @media (max-width: 560px) { .bicho { grid-template-columns: 84px minmax(0, 1fr); } .bicho canvas { width: 84px; height: 84px; } .caminhos { grid-template-columns: 1fr; } }
+  .baloes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 14px; margin: 6px 0 22px; }
+  .bal { border: 3px solid #000; background: #0c1230; color: #fff; padding: 10px 12px; box-shadow: 4px 4px 0 var(--c); display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 2px 10px; align-items: center; }
+  .bal canvas { width: 62px; height: 62px; }
+  .bal h3 { font-family: var(--f-logo); font-weight: normal; font-size: 17px; line-height: 1.1; }
+  .bal .num { font-size: 13px; opacity: 0.85; }
+  .bal p { grid-column: 1 / -1; font-size: 14px; line-height: 1.35; }
+  .mapas { display: grid; gap: 22px; margin-top: 10px; }
+  .mapa { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 18px; align-items: start; border-top: 3px dashed var(--tinta-2); padding-top: 18px; }
+  .mapa:first-child { border-top: none; padding-top: 0; }
+  @media (max-width: 640px) { .mapa { grid-template-columns: 1fr; } }
+  .mapa canvas { display: block; width: 100%; height: auto; border: 3px solid #000; box-shadow: 4px 4px 0 #000; }
+  .mapa h3 { font-family: var(--f-logo); font-weight: normal; font-size: 22px; line-height: 1.1; }
+  .mapa h3 small { display: block; font-family: var(--f-pixel); font-size: 9px; color: var(--tinta-2); margin-bottom: 4px; }
+  .mapa p { margin-top: 6px; line-height: 1.45; }
+  .ondas { list-style: none; margin: 10px 0 16px; padding: 0; display: grid; gap: 8px; }
+  .ondas li { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; align-items: center; border: 3px solid #000; background: #fff; padding: 8px 10px; box-shadow: 4px 4px 0 var(--laranja); line-height: 1.4; }
+  .ondas b.n { font-family: var(--f-pixel); font-size: 11px; background: #000; color: var(--amarelo); padding: 8px 4px; text-align: center; }
+</style>
+</head>
+<body style="--cor: var(--laranja)">
+
+<section class="mesa" aria-label="Capa">
+  <div data-capa="9"></div>
+  <div class="mesa-acoes">
+    <a class="botao" href="#editorial">Abrir a revista ▼</a>
+    <a class="botao escuro" href="#cdrom">💿 Direto pro CD-ROM</a>
+    <a class="botao alt" href="../../">◄ Banca</a>
+  </div>
+</section>
+
+<nav class="nav" aria-label="Seções da revista">
+  <a class="nav-logo" href="../../">SUPER <i>NEON</i> Nº9</a>
+  <a href="#editorial">Editorial</a>
+  <a href="#plantao">Plantão</a>
+  <a href="#estoura-balao">Análise</a>
+  <a href="#turma">A turma</a>
+  <a href="#baloes">Balões</a>
+  <a href="#detonado">Detonado</a>
+  <a href="#dicas">Dicas</a>
+  <a href="#cartas">Cartas</a>
+  <a href="#classificados">Classificados</a>
+  <a href="#cdrom">CD-ROM</a>
+</nav>
+
+<main class="revista">
+
+  <article class="pagina surge" id="editorial">
+    <span class="chapeu">Editorial</span>
+    <h1 class="titulo">Olha a chuva! É mentira. Olha o balão!</h1>
+    <p class="linha-fina">Depois de dez andares de escuridão, a redação pediu luz, milho e sanfona. Ganhou tudo isso e mais uma invasão.</p>
+    <div class="colunas">
+      <p>Julho é mês de festa julina, e festa julina tem fogueira, quadrilha, pamonha e correio elegante. O que ela <b>não pode ter</b> é balão. Balão solto cai aceso, queima mata, casa e fiação. Soltar balão que pode provocar incêndio é crime ambiental no Brasil.</p>
+      <p>Então viramos a ideia do avesso: no jogo desta edição, os balões são os vilões. <b>Estoura Balão!</b> é uma defesa de torres: os balões seguem por uma trilha, e você monta uma turma de bichos brasileiros para estourar tudo antes que cheguem na floresta.</p>
+      <p>Tem tucano que atira dardo, capivara que arremessa pamonha explosiva e um jacaré que comeu pimenta demais. Tem lobo-guará na sanfona. E, na onda 40, tem <b>ele</b>: o Balãozão.</p>
+      <h3>O que tem nesta edição</h3>
+      <p>A ficha completa <a href="#turma">dos 8 bichos</a> com todas as melhorias, o <a href="#baloes">guia dos balões</a>, o <a href="#detonado">detonado dos 4 mapas</a> e, claro, os <a href="#dicas">códigos secretos</a>.</p>
+      <p class="assinatura">A Redação</p>
+    </div>
+
+    <h2 class="titulo" style="font-size:34px;margin-top:30px">Nesta edição</h2>
+    <ul class="sumario">
+      <li><a href="#plantao"><span>04</span><div><b>Plantão Neon</b><small>Notícias do arraial</small></div></a></li>
+      <li><a href="#estoura-balao"><span>06</span><div><b>Estoura Balão!</b><small>Capa! A análise completa</small></div></a></li>
+      <li><a href="#turma"><span>10</span><div><b>A turma</b><small>8 bichos, 48 melhorias</small></div></a></li>
+      <li><a href="#baloes"><span>16</span><div><b>Guia dos balões</b><small>O que tem dentro de cada um</small></div></a></li>
+      <li><a href="#detonado"><span>20</span><div><b>Detonado</b><small>Os 4 mapas e as ondas perigosas</small></div></a></li>
+      <li><a href="#dicas"><span>26</span><div><b>Dicas &amp; Macetes</b><small>Códigos e a cartilha do arraial</small></div></a></li>
+      <li><a href="#cartas"><span>28</span><div><b>Cartas</b><small>O correio (elegante) da galera</small></div></a></li>
+      <li><a href="#cdrom"><span>32</span><div><b>CD-ROM</b><small>O jogo completo desta edição</small></div></a></li>
+    </ul>
+    <div class="folio"><span>Super Neon Nº 9 · Edição especial</span><span>3</span></div>
+  </article>
+
+  <section class="pagina surge" id="plantao" style="--cor: var(--ciano)">
+    <span class="chapeu">Plantão Neon</span>
+    <h2 class="titulo">Notícias do arraial</h2>
+    <div class="noticias">
+      <div class="noticia" style="--c: var(--laranja)">
+        <h3>Capivara vence concurso de pamonha</h3>
+        <p>Os jurados elogiaram o recheio, a textura e o raio da explosão. O segundo lugar pediu recontagem e um capacete.</p>
+      </div>
+      <div class="noticia" style="--c: var(--verde)">
+        <h3>Falta pimenta em três estados</h3>
+        <p>Produtores confirmam que um único cliente levou a safra inteira. Ele pagou em moedas, sorriu com muitos dentes e saiu soltando fumaça.</p>
+      </div>
+      <div class="noticia" style="--c: var(--magenta)">
+        <h3>Preguiça se atrasa para a própria entrevista</h3>
+        <p>Marcamos na Nº 8. Ela chegou agora. Disse apenas: "gelado". Consideramos a melhor entrevista do ano.</p>
+      </div>
+      <div class="noticia" style="--c: var(--vermelho)">
+        <h3>Viu um balão de verdade? Avise</h3>
+        <p>Esta é séria: se você vir alguém soltando balão ou um balão caindo, não chegue perto. Conte para um adulto e ligue para os bombeiros, no <b>193</b>.</p>
+      </div>
+    </div>
+    <div class="folio"><span>Plantão</span><span>4</span></div>
+  </section>
+
+  <section class="pagina surge" id="analises" style="--cor: var(--laranja)">
+    <span class="chapeu">Análise</span>
+    <h2 class="titulo">A melhor festa do ano</h2>
+    <p class="linha-fina">Notas de 0 a 5 em Gráfico, Som, Jogabilidade e Diversão.</p>
+
+    <article class="analise" id="estoura-balao" style="--c:#ff8a00">
+      <div class="analise-topo"><h3>Estoura Balão!</h3><span>Defesa de torres · 1 jogador · ★ Capa</span></div>
+      <div class="analise-corpo">
+        <div class="prints">
+          <figure class="print" style="--r:-1.5deg"><img src="prints/estoura-balao-1.jpg" alt="Mapa da Quermesse visto de cima, com uma fila de balões coloridos na trilha de terra e tucano, capivara, tatu e jacaré atacando" loading="lazy" width="640" height="480"><figcaption>Quermesse: a fila andou, e a bicharada não perdoou.</figcaption></figure>
+          <figure class="print" style="--r:1.2deg"><img src="prints/estoura-balao-2.jpg" alt="O Balãozão, balão roxo gigante de cara feia, avança pela trilha acompanhado de balões-mestres em forma de estrela" loading="lazy" width="640" height="480"><figcaption>Onda 40. Ele chegou, e trouxe os amigos.</figcaption></figure>
+        </div>
+        <div>
+          <div class="texto">
+            <p>A regra cabe num bilhete: o balão entra por um lado, a mata fica do outro. No meio, você coloca <b>bichos</b>. Cada um ataca sozinho, do seu jeito, e cada balão estourado vira moeda para comprar mais bichos e melhorias.</p>
+            <p>A graça está nas camadas. Dentro do balão rosa tem um laranja, dentro dele um amarelo, e assim vai até o azul. Depois aparecem os encrenqueiros: a <b>Lata</b>, que dardo não fura; o <b>Carvão</b>, que ri de explosão; e os <b>camuflados</b>, que só bicho de olho treinado enxerga. Turma de um bicho só sofre. A gente tentou.</p>
+            <p>Cada bicho tem <b>dois caminhos de melhoria</b>, e só um deles chega ao nível 3. Essa escolha muda tudo: o mesmo jacaré vira um Dragão do Pantanal ou um lança-chamas que não para nunca. São 40 ondas, 4 mapas, 3 dificuldades e um modo infinito para quem não quer que a festa acabe. E o jogo <b>salva sozinho</b> entre as ondas.</p>
+          </div>
+          <div class="ficha"><dl><dt>Gênero</dt><dd>Defesa de torres</dd><dt>Ondas</dt><dd>40, ou infinitas</dd><dt>Controles</dt><dd>Mouse, toque, teclado e controle</dd><dt>Dificuldade</dt><dd>Fácil, Normal ou Difícil, em 4 mapas</dd></dl></div>
+          <div class="notas">
+            <div class="nota-final"><div><small>NOTA</small><b>4,9</b></div></div>
+            <h4>Notas</h4>
+            <div class="nota" style="--v:5">Gráfico<i></i><b>5,0</b></div>
+            <div class="nota" style="--v:4.5">Som<i></i><b>4,5</b></div>
+            <div class="nota" style="--v:5">Jogabilidade<i></i><b>5,0</b></div>
+            <div class="nota" style="--v:5">Diversão<i></i><b>5,0</b></div>
+          </div>
+          <p class="veredito">Veredito: "só mais uma onda" virou a frase mais dita da redação. Fechamos esta edição com dois dias de atraso, e a culpa é da capivara.</p>
+          <p class="jogar-agora"><a class="botao" href="../../jogos/estoura-balao/">▶ Jogar Estoura Balão!</a></p>
+        </div>
+      </div>
+    </article>
+
+    <h2 class="titulo" style="font-size:34px;margin-top:30px">Como funciona a pontuação</h2>
+    <div class="colunas">
+      <p>Cada camada estourada vale 10 pontos, gigante vale mais, e fechar uma onda vale <b>50 × o número da onda</b>. Quem <b>adianta</b> a próxima onda com balão ainda na trilha ganha um bônus. Vencer as 40 ondas vale 5.000, mais até 15.000 conforme as vidas que sobraram.</p>
+      <p>Tudo isso é multiplicado pela dificuldade (Fácil ×0,6, Normal ×1, Difícil ×1,5) e pelo mapa (até ×1,6 na Lua). Cada dificuldade tem o seu Hall da Fama, e o modo infinito também. Com código ligado, o placar não conta.</p>
+    </div>
+    <div class="folio"><span>Análise</span><span>6–9</span></div>
+  </section>
+
+  <section class="pagina surge" id="turma" style="--cor: var(--verde)">
+    <span class="chapeu">A turma</span>
+    <h2 class="titulo">Oito bichos contra o fogo</h2>
+    <p class="linha-fina">Preços do modo Normal. No Fácil tudo sai mais barato; no Difícil, mais caro. Lembre: só um dos dois caminhos chega ao nível 3.</p>
+    <div class="turma" id="listaTurma"></div>
+    <p class="box-aviso">🌵 E o <b>Mandacaru</b>? Não é bicho, é armadilha: custa 40, vai em cima da trilha e estoura 12 balões que passarem por ele. Perto da saída, já salvou muita mata.</p>
+    <div class="folio"><span>A turma</span><span>10–15</span></div>
+  </section>
+
+  <section class="pagina surge" id="baloes" style="--cor: var(--magenta)">
+    <span class="chapeu">Guia dos balões</span>
+    <h2 class="titulo">O que tem aí dentro?</h2>
+    <p class="linha-fina">"Vidas" é quanto você perde se o balão escapar inteiro. Balão grande no fim da trilha é encrenca grande.</p>
+    <div class="baloes" id="listaBaloes"></div>
+    <div class="folio"><span>Guia dos balões</span><span>16–19</span></div>
+  </section>
+
+  <section class="pagina surge" id="detonado" style="--cor: var(--azul, #2f5bff)">
+    <span class="chapeu">Detonado</span>
+    <h2 class="titulo">Os 4 mapas</h2>
+    <p class="linha-fina">Desenhados a partir do próprio jogo. Bom lugar é lugar de onde se alcança a trilha mais de uma vez.</p>
+    <div class="mapas">
+      <div class="mapa"><canvas data-mapa="quermesse" aria-label="Mapa da Quermesse"></canvas><div><h3><small>TRILHA FÁCIL · PONTOS ×1</small>Quermesse</h3><p>A trilha mais comprida do jogo, em zigue-zague. As faixas de grama entre uma volta e outra são ouro: um bicho no meio delas acerta os balões <b>na ida e na volta</b>.</p><p>Comece com um tucano na primeira faixa e um tatu-bola na curva da direita. Deixe as barracas embaixo, no canto, onde ninguém alcança nada mesmo.</p></div></div>
+      <div class="mapa"><canvas data-mapa="praia" aria-label="Mapa da Praia do Forró"></canvas><div><h3><small>TRILHA MÉDIA · PONTOS ×1,15</small>Praia do Forró</h3><p>O mar ocupa um canto inteiro, mas a trilha se enrola bem no meio. O miolo, entre as duas descidas, é o melhor ponto do mapa para capivara e jacaré.</p><p>Ponha o lobo-guará ali perto e toque o forró: quase toda a turma cabe na roda dele.</p></div></div>
+      <div class="mapa"><canvas data-mapa="serra" aria-label="Mapa da Serra da Neblina"></canvas><div><h3><small>TRILHA DIFÍCIL · PONTOS ×1,35</small>Serra da Neblina</h3><p>Trilha curta e reta, com pedra no meio do caminho. Os balões passam depressa e só uma vez em quase todo lugar.</p><p>Uma <b>preguiça</b> em cada curva segura a fila. A onça brilha aqui, porque alcança o mapa inteiro de qualquer canto.</p></div></div>
+      <div class="mapa"><canvas data-mapa="lua" aria-label="Mapa da Lua de São Jorge"></canvas><div><h3><small>TRILHA CABULOSA · PONTOS ×1,6</small>Lua de São Jorge</h3><p><b>Duas entradas</b>, com os balões se revezando. Defender as duas pontas custa caro demais no começo.</p><p>As trilhas se juntam <b>no corredor do meio e na saída</b>. Monte a defesa grudada nesses dois trechos e cuide das pontas só depois.</p></div></div>
+    </div>
+
+    <h2 class="titulo" style="font-size:34px;margin-top:34px">Ondas para ficar de olho</h2>
+    <ul class="ondas">
+      <li><b class="n">16</b><span><b>Primeiros camuflados.</b> Tenha um Olho Vivo (tucano), um Olho de Jacaré ou a Lamparina do lobo-guará antes dela.</span></li>
+      <li><b class="n">20</b><span><b>Carvão.</b> Pamonha comum e fogo não fazem nada. Tucano, tatu e onça resolvem.</span></li>
+      <li><b class="n">23</b><span><b>Lata.</b> Agora é o contrário: dardo e espinho batem e voltam. Capivara, jacaré, preguiça, o Casco em Brasa do tatu ou a Zarabatana de Prata da onça.</span></li>
+      <li><b class="n">27</b><span><b>A enxurrada.</b> Quase 300 balões de uma vez. Dano em área e muito furo.</span></li>
+      <li><b class="n">30</b><span><b>Balão-Mestre.</b> O primeiro gigante. Não congela nem fica atordoado fácil, e solta quatro balões de Barro.</span></li>
+      <li><b class="n">39</b><span><b>Zepelim Junino.</b> Tem quatro Mestres dentro. É o ensaio geral para o que vem depois.</span></li>
+      <li><b class="n">40</b><span><b>O Balãozão.</b> Lento, enorme e recheado com dois Zepelins. Leia a dica 6 da <a href="#dicas">cartilha</a>.</span></li>
+    </ul>
+    <div class="folio"><span>Detonado</span><span>20–25</span></div>
+  </section>
+
+  <section class="pagina surge" id="dicas" style="--cor: var(--amarelo)">
+    <span class="chapeu" style="color:#000">Dicas &amp; Macetes</span>
+    <h2 class="titulo">Códigos secretos</h2>
+    <div class="dicas">
+      <div class="dica" style="--c:#ff8a00">
+        <h3>Estoura Balão!</h3>
+        <div class="dica-corpo">
+          <div class="senha"><code>KONAMI</code><p>Vidas infinitas.</p></div>
+          <div class="senha"><code>QUENTAO</code><p>Comece com 5.000 moedas a mais.</p></div>
+          <div class="senha"><code>ROJAO</code><p>Foguetório sem espera.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="box-aviso">⚠ Com qualquer código ligado, o recorde não é salvo e o placar fica fora do Hall da Fama. O KONAMI também vale pela sequência ↑ ↑ ↓ ↓ ← → ← → B A com o menu aberto.</p>
+
+    <h2 class="titulo" style="font-size:34px;margin-top:34px">A cartilha do arraial</h2>
+    <div class="colunas">
+      <h3>1. Curva é lugar de tatu</h3>
+      <p>O tatu-bola solta espinhos para todos os lados. No meio de uma reta, metade se perde. Dentro de uma curva, quase todos acertam.</p>
+      <h3>2. Barraca cedo, lucro longo</h3>
+      <p>A barraca custa 900 e rende 90 por onda: se paga em dez. Comprada na onda 8, é um negócio. Comprada na 35, é doação.</p>
+      <h3>3. Lobo no centro da roda</h3>
+      <p>A sanfona acelera todo mundo em volta. Dois lobos no mesmo lugar <b>não somam</b>: vale o melhor de cada efeito. Espalhe.</p>
+      <h3>4. Adiante a onda</h3>
+      <p>Sobrou defesa? Assim que todos os balões da onda tiverem entrado, o botão vira ADIANTAR. Vale pontos de bônus, e as moedas chegam mais cedo.</p>
+      <h3>5. Foguetório é seguro de vida</h3>
+      <p>Ele acerta todos os balões da tela e demora um minuto de onda para recarregar. Guarde para quando a fila estiver chegando na saída.</p>
+      <h3>6. Como furar o Balãozão</h3>
+      <p>Ele é lento, então dá tempo. Invista em dano contra gigante: Pamonha Atômica, Rainha da Mata, Dragão do Pantanal ou Tucano-Rei. E não gaste tudo nele: lá dentro tem dois Zepelins, oito Mestres e muito Barro.</p>
+    </div>
+    <div class="folio"><span>Dicas &amp; Macetes</span><span>26–27</span></div>
+  </section>
+
+  <section class="pagina surge" id="cartas" style="--cor: var(--vermelho)">
+    <span class="chapeu">Cartas</span>
+    <h2 class="titulo">Fala, leitor!</h2>
+    <div class="cartas">
+      <div class="carta" style="--r:-0.8deg">
+        <p class="msg">Venci a Cuca!!! Demorei três semanas e quebrei um lápis de raiva. Minha avó torceu do começo ao fim, como vocês mandaram.</p>
+        <p class="de">Enzo, 10 anos, Goiânia (GO)</p>
+        <p class="resp"><b>SN:</b> Enzo, a redação inteira aplaudiu de pé. Mande um beijo para a sua avó e um lápis novo para você.</p>
+      </div>
+      <div class="carta" style="--r:0.6deg">
+        <p class="msg">Depois da Cripta Neon eu durmo com a luz acesa. Podem fazer um jogo com bichinho fofo agora?</p>
+        <p class="de">Júlia, 9 anos, Belém (PA)</p>
+        <p class="resp"><b>SN:</b> Feito, Júlia! Tem capivara de chapéu de palha. Ela joga pamonha que explode, mas é muito educada.</p>
+      </div>
+      <div class="carta" style="--r:-0.3deg">
+        <p class="msg">Meu pai é bombeiro e diz que julho é o mês em que ele mais trabalha por causa de balão. Falem disso na revista!</p>
+        <p class="de">Rafael, 12 anos, Guarulhos (SP)</p>
+        <p class="resp"><b>SN:</b> Rafael, esta edição inteira é para o seu pai e os colegas dele. Balão bom é balão estourado no videogame.</p>
+      </div>
+      <div class="carta" style="--r:0.9deg">
+        <p class="msg">Prezados, solicito devolução do meu gorro vermelho. A chave do diretor de arte está no andar 9.</p>
+        <p class="de">Anônimo (assinatura de um pé só)</p>
+        <p class="resp"><b>SN:</b> Gorro enviado pelo correio elegante. O diretor de arte está há dois dias no andar 9. Se alguém o encontrar, avise.</p>
+      </div>
+    </div>
+    <div class="folio"><span>Cartas</span><span>28–29</span></div>
+  </section>
+
+  <section class="pagina surge" id="classificados" style="--cor: var(--tinta)">
+    <span class="chapeu">Classificados</span>
+    <h2 class="titulo">Troca-troca</h2>
+    <div class="classificados">
+      <div class="classificado"><b>Procuro</b>Par para a quadrilha. Danço bem, mas giro muito rápido e solto espinhos. Tratar com o Tatu.<span class="tel">TEL (62) 5555-0909</span></div>
+      <div class="classificado"><b>Vendo</b>Raspadinha artesanal. Entrega em até 40 ondas.<span class="tel">FALAR COM A PREGUIÇA</span></div>
+      <div class="classificado"><b>Aulas</b>Sanfona para iniciantes. Os vizinhos ficam 15% mais rápidos ou seu dinheiro de volta.<span class="tel">TEL (61) 5555-0170</span></div>
+      <div class="classificado"><b>Troco</b>Binóculo usado por óculos de ver balão camuflado. Motivo: não vi nenhum.<span class="tel">CX. POSTAL 1616</span></div>
+      <div class="classificado"><b>Doa-se</b>Papel picado roxo, uns 200 quilos. Origem: Balãozão. Retirar no local.<span class="tel">ARRAIAL, ONDA 40</span></div>
+      <div class="classificado"><b>Perdeu-se</b>Um dente de jacaré, ainda quente. O dono tem outros setenta, mas sente falta.<span class="tel">TEL (65) 5555-0123</span></div>
+    </div>
+    <div class="anuncio" style="--anuncio: linear-gradient(135deg, #14205a, #ff2bd6 55%, #ff8a00)">
+      <h3>Pamonha da Capi</h3>
+      <p>Doce, salgada ou atômica. Feita na hora, embrulhada na palha e arremessada direto na sua mesa. Peça a de queijo. Desvie da apimentada.</p>
+      <span class="preco">3 por R$ 10,00</span>
+      <small>Produto imaginário. A Capi não se responsabiliza por telhados.</small>
+    </div>
+    <div class="folio"><span>Classificados</span><span>30–31</span></div>
+  </section>
+
+  <section class="cdrom-mesa" id="cdrom" aria-label="CD-ROM da edição">
+    <div data-cdrom="9"></div>
+  </section>
+
+  <section class="pagina surge" style="--cor: var(--magenta)">
+    <span class="chapeu">Até a próxima</span>
+    <h2 class="titulo">A festa acabou, a mata ficou</h2>
+    <p class="linha-fina">Nove edições e vinte e um jogos depois, a redação vai varrer o papel picado e comer a última pamonha. A que não explode. Os CD-ROMs continuam aqui, e o Hall da Fama continua aberto.</p>
+    <p><a class="botao escuro" href="../../">◄ Voltar para a banca</a> <a class="botao alt" href="../../#hall">Ver o Hall da Fama</a></p>
+    <h3 style="font-family:var(--f-grito);font-size:24px;margin-top:26px;font-weight:normal">Expediente</h3>
+    <div class="expediente">
+      <p><b>Super Neon</b>, a revista de games que vem com jogo. Número 9, Ano 2. Edição especial.</p>
+      <p><b>Redação:</b> de chapéu de palha. <b>CD-ROM:</b> jogo feito só com HTML, CSS e JavaScript.</p>
+      <p>Fan games não oficiais e sem fins lucrativos. Estoura Balão! é um jogo original, inspirado no gênero de defesa de torres. Os clássicos que inspiraram nossos jogos são marcas de seus respectivos donos. Nenhum balão de verdade foi solto para fazer esta edição.</p>
+    </div>
+    <div class="folio"><span>Super Neon Nº 9</span><span>34</span></div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <a href="../08/">◄ Edição anterior</a> · <a href="../../">Banca</a>
+</footer>
+
+<script src="../../shared/common.js"></script>
+<script src="../../shared/firebase-config.js"></script>
+<script src="../../shared/ranking.js"></script>
+<script src="../../shared/presenca.js"></script>
+<script src="../../revista/edicoes.js"></script>
+<script src="../../revista/revista.js"></script>
+<script src="../../revista/musica.js"></script>
+<script src="../../jogos/estoura-balao/dados.js"></script>
+<script src="../../jogos/estoura-balao/motor.js"></script>
+<script src="../../jogos/estoura-balao/arte.js"></script>
+<script>
+// Fichas dos bichos, guia dos balões e mapas saem dos dados do próprio jogo (jogos/estoura-balao/dados.js).
+(() => {
+  const { BICHOS, BALOES, W, H } = BALAO_DADOS;
+  const tela = (px, unid) => {
+    const cv = document.createElement('canvas'); cv.width = cv.height = px;
+    const g = cv.getContext('2d'); g.setTransform(px / unid, 0, 0, px / unid, px / 2, px / 2);
+    return [cv, g];
+  };
+  const DICA = {
+    tucano: 'O primeiro da turma em qualquer mapa. O caminho do Olho Vivo resolve os camuflados cedo e barato.',
+    tatu: 'Alcance curto e muito estrago. Dentro da curva, sempre.',
+    capivara: 'A resposta para a Lata e para fila apertada. Não mira em camuflado, mas a explosão pega os que estiverem perto do alvo. Precisa de companhia contra o Carvão.',
+    preguica: 'Estoura uma camada por sopro, mas o forte é segurar a fila para os outros. Balão de Geada e gigante não congelam.',
+    onca: 'Pode ficar em qualquer canto do mapa. Mire no FORTE quando os gigantes chegarem.',
+    jacare: 'Quanto mais apertada a fila, melhor. Coloque onde a trilha vem de frente para ele.',
+    lobo: 'Não ataca. Vale mais quanto mais bichos tiver em volta.',
+    barraca: 'Não ataca, mas paga a festa. Use os cantos onde ninguém alcança a trilha.',
+  };
+  for (const [id, T] of Object.entries(BICHOS)) {
+    const el = document.createElement('div');
+    el.className = 'bicho'; el.style.setProperty('--c', T.cor);
+    const [cv, g] = tela(232, 62);
+    BalaoArte.bicho(g, id);
+    const lista = (cam, cor) => `<ol style="--k:${cor}">${T[cam].map(u => `<li><b>${u.nome}</b> <i>(${u.preco})</i><br>${u.desc}</li>`).join('')}</ol>`;
+    el.innerHTML = `<div><h3>${T.nome}</h3><span class="preco-b">${T.preco} MOEDAS</span><p>${T.desc} ${DICA[id]}</p></div><div class="caminhos">${lista('a', '#ffd400')}${lista('b', '#00e5ff')}</div>`;
+    el.prepend(cv);
+    document.getElementById('listaTurma').appendChild(el);
+  }
+  const SOBRE = {
+    azul: 'O mais simples. Vem em bando.', verde: 'Um pouco mais ligeiro.', amarelo: 'Começa a apertar o passo.', laranja: 'Rápido. Pede gelo.', rosa: 'O mais veloz de todos.',
+    carvao: 'Não liga para explosão nem fogo.', geada: 'Não congela.', lata: 'Dardo e espinho não furam.', barro: 'Aguenta 10 pancadas antes de quebrar.',
+    mestre: 'Gigante. Estrela de papel com cara de poucos amigos.', zepelim: 'Gigante. Lento e muito resistente.', balaozao: 'O chefão da onda 40.',
+  };
+  for (const [id, B] of Object.entries(BALOES)) {
+    const el = document.createElement('div');
+    el.className = 'bal'; el.style.setProperty('--c', B.cor);
+    const [cv, g] = tela(124, B.r * 3.1);
+    BalaoArte.balao(g, id, B.r);
+    const cont = {};
+    for (const f of B.filhos) cont[f] = (cont[f] || 0) + 1;
+    const dentro = Object.entries(cont).map(([f, n]) => `${n} ${BALOES[f].nome}`).join(' + ') || 'nada';
+    el.innerHTML = `<div><h3>${B.nome}</h3><span class="num">${B.peso.toLocaleString('pt-BR')} ${B.peso === 1 ? 'vida' : 'vidas'}</span></div><p>${SOBRE[id]} <b>Dentro:</b> ${dentro}.</p>`;
+    el.prepend(cv);
+    document.getElementById('listaBaloes').appendChild(el);
+  }
+  for (const cv of document.querySelectorAll('canvas[data-mapa]')) { cv.width = W; cv.height = H; BalaoArte.mapa(cv.getContext('2d'), cv.dataset.mapa); }
+})();
+</script>
+</body>
+</html>
